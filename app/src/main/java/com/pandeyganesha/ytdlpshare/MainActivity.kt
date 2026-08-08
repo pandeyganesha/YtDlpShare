@@ -48,7 +48,7 @@ private fun downloadWithTermux(url: String){
             "com.termux.RUN_COMMAND_ARGUMENTS",
             arrayOf(
                 "-P",
-                "/data/data/com.termux/files/home/storage/downloads/yt-dlp",
+                "/data/data/com.termux/files/home/storage/downloads/yt-dlp/videos",
                 "--exec",
                 "sh -c 'termux-notification -t \"yt-dlp\" -c \"Download complete\"'",
                 url
