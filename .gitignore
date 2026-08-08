@@ -1,0 +1,32 @@
+# Gradle
+.gradle/
+/build/
+/app/build/
+/captures/
+
+# Local configuration (contains machine-specific SDK path / secrets)
+local.properties
+
+# IDE - Android Studio / IntelliJ
+*.iml
+.idea/
+
+# Native / NDK
+.externalNativeBuild/
+.cxx/
+
+# Kotlin
+.kotlin/
+
+# Signing keys - never commit these
+*.jks
+*.keystore
+keystore.properties
+
+# Log/Debug
+*.log
+*.hprof
+
+# OS
+.DS_Store
+Thumbs.db
